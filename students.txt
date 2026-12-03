@@ -1,0 +1,8 @@
+name,math,physics,english
+Ana,15,12,17
+Ben,9,11,8
+
+Chloé,18,17,19
+Dan,14,abc,13
+Eva,11,16
+Farid,7,10,12

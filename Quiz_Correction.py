@@ -1,5 +1,5 @@
-answers = ["b","a","d","c"]
-corrects = ["b","c","d","a"]
+answers = ["b","a","d","c","c"]
+corrects = ["b","c","d","a","d"]
 
 right = 0
 total = 0
